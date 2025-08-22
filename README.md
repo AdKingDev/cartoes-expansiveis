@@ -1,11 +1,11 @@
-# 🎴 Cartões Expansíveis - Assassin’s Creed
+# Cartões Expansíveis - Assassin’s Creed
 
 Um projeto interativo e responsivo que exibe **cartões expansíveis** dos principais protagonistas da saga *Assassin’s Creed*.  
 Ao clicar em um cartão, ele se expande suavemente e revela o nome do personagem destacado.  
 
 ---
 
-## 🚀 Tecnologias Utilizadas
+## Tecnologias Utilizadas
 
 - **HTML5** – Estrutura do projeto  
 - **CSS3** – Estilização, responsividade e efeitos visuais  
@@ -14,22 +14,13 @@ Ao clicar em um cartão, ele se expande suavemente e revela o nome do personagem
 
 ---
 
-## 📌 Funcionalidades
-
-- Layout responsivo para diferentes tamanhos de tela  
-- Animações suaves na expansão dos cartões  
-- Exibição de personagens icônicos da franquia *Assassin’s Creed*  
-- Créditos e assinatura no rodapé  
-
----
-
-## 📱 Responsividade
+## Responsividade
 
 - Em dispositivos com largura **≤ 480px**, apenas **3 cartões** são exibidos para melhor experiência mobile.  
 
 ---
 
-## 🖼️ Personagens Incluídos
+## Personagens Incluídos
 
 - Altaïr Ibn'La Ahad  
 - Ezio Auditore da Firenze  
@@ -37,3 +28,7 @@ Ao clicar em um cartão, ele se expande suavemente e revela o nome do personagem
 - Edward Kenway  
 - Shay Patrick Cormac  
 - Arno Victor Dorian  
+
+---
+## Link do Vercel
+[Visite o projeto](https://cartoes-expansiveis.vercel.app/)
